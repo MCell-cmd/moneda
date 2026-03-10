@@ -1,0 +1,24 @@
+{
+  "name": "fronteiro-scraper",
+  "version": "0.1.0",
+  "description": "Scrapers de precios para la app Fronteiro",
+  "type": "module",
+  "scripts": {
+    "scrape:sipc": "node --loader ts-node/esm src/sipc.ts",
+    "scrape:eldorado": "node --loader ts-node/esm src/eldorado.ts",
+    "scrape:dfa": "node --loader ts-node/esm src/dfa.ts",
+    "scrape:exchange": "node --loader ts-node/esm src/exchange-rates.ts",
+    "scrape:all": "node --loader ts-node/esm src/scheduler.ts"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "axios": "^1.7.0",
+    "csv-parse": "^5.5.0",
+    "dotenv": "^16.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.6.0"
+  }
+}
